@@ -37,27 +37,40 @@ header{
     color:white;
 }
 
-.nav{
-    display:flex;
-
-    justify-content:space-between;
-
-    align-items:center;
-
-    padding:18px 0;
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 18px 0;
 }
 
-.logo{
-    display:flex;
-    align-items:center;
-    gap:12px;
-
-    color:white;
-    text-decoration:none;
-
-    font-size:1.4rem;
-    font-weight:bold;
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+  color: white;
+  text-decoration: none;
+  font-size: 1.35rem;
+  font-weight: bold;
+  white-space: nowrap;
 }
+
+.primary-nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.5rem;
+}
+
+.primary-nav a {
+  margin-left: 0;
+  padding: 8px 12px;
+  white-space: nowrap;
+}
+
 
 nav a{
 
@@ -872,6 +885,8 @@ nav a:not(.remote-support-nav-btn):hover{
     border-radius:10px;
 
     margin-left:25px;
+	
+	white-space: nowrap;
 
     box-shadow:
         0 4px 12px rgba(0,0,0,.15);
@@ -908,6 +923,8 @@ nav a:not(.remote-support-nav-btn):hover{
     border-radius: 10px;
 
     margin-left: 25px;
+	
+	white-space: nowrap;
 
     box-shadow:
         0 4px 12px rgba(0, 0, 0, .15);
@@ -2869,11 +2886,16 @@ footer {
   transform: translateY(-7px) rotate(-45deg);
 }
 
+/* Tablet & Mobile Drawer (place AFTER @media (max-width: 768px)) */
 @media (max-width: 1024px) {
   header {
     z-index: 1000;
   }
-  
+
+  header.is-menu-open {
+    background: rgba(13, 45, 82, 0.96);
+  }
+
   .page-header {
     padding-top: 165px;
     padding-bottom: 65px;
@@ -2881,12 +2903,6 @@ footer {
 
   .hero {
     padding-top: 110px;
-  }
-
-  
-
-  header.is-menu-open {
-    background: rgba(13, 45, 82, 0.96);
   }
 
   .nav {
@@ -2897,6 +2913,7 @@ footer {
   .logo {
     font-size: 1.15rem;
     min-width: 0;
+    flex-shrink: 1;
   }
 
   .logo span {
@@ -2918,6 +2935,7 @@ footer {
     right: 0;
     flex-direction: column;
     align-items: stretch;
+    justify-content: flex-start;
     gap: 0.35rem;
     padding: 1rem 1.25rem 1.25rem;
     background: #0d2d52;
@@ -2931,9 +2949,9 @@ footer {
   }
 
   .primary-nav a {
-    margin-left: 0;
     padding: 0.75rem 0.9rem;
     border-radius: 8px;
+    white-space: normal;
   }
 
   .dropdown {
@@ -2964,9 +2982,10 @@ footer {
     color: #ffffff;
   }
 
-  .remote-support-nav-btn {
-    margin-left: 0 !important;
-    margin-top: 0.5rem;
+  .primary-nav .remote-support-nav-btn,
+  .primary-nav .payments-nav-btn {
+    margin-left: 0;
+    margin-top: 0.35rem;
     text-align: center;
   }
 }
