@@ -137,6 +137,31 @@ const { title = "Mainstay Computing Ltd." } = Astro.props;
   </div>
 </footer>
 
+<button
+  type="button"
+  id="back-to-top"
+  class="back-to-top"
+  aria-label="Back to top"
+  title="Back to top"
+>
+  <svg
+    xmlns="http://www.w3.org/2000/svg"
+    width="20"
+    height="20"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="2.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    aria-hidden="true"
+  >
+    <path d="m18 15-6-6-6 6" />
+  </svg>
+</button>
+
+
+
 <script is:inline>
   (() => {
     const header = document.getElementById("site-header");
@@ -179,6 +204,27 @@ const { title = "Mainstay Computing Ltd." } = Astro.props;
       }
     });
   })();
+  
+  
+// Back to Top button
+    const backToTopBtn = document.getElementById("back-to-top");
+    if (backToTopBtn) {
+      const toggleBackToTop = () => {
+        backToTopBtn.classList.toggle("is-visible", window.scrollY > 350);
+      };
+
+      window.addEventListener("scroll", toggleBackToTop, { passive: true });
+      toggleBackToTop(); // Run once on load in case page opens mid-scroll
+
+      backToTopBtn.addEventListener("click", () => {
+        const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        window.scrollTo({
+          top: 0,
+          behavior: prefersReducedMotion ? "auto" : "smooth",
+        });
+      });
+    }  
+
 </script>
 
 </body>
