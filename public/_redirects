@@ -5,8 +5,7 @@
 # Do not redirect missing PDFs to unrelated pages; restore assets or serve 404/410.
 # Excluded legacy WordPress feeds, category and author archives; review separately.
 
-/about/warranty-policy/ /about 301
-/about/warranty-policy /about 301
+
 /about/careers/ /about 301
 /about/careers /about 301
 /services/computer-repairs/ /services 301
