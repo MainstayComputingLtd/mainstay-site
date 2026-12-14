@@ -1973,7 +1973,13 @@ footer {
   font-size: 1.1rem;
   padding: 1rem 2rem;
   min-width: 240px;
+  cursor: pointer;
 }
+
+.converge-pay-btn:disabled {
+  cursor: pointer;
+}
+
 
 /* PAYMENT METHODS */
 
