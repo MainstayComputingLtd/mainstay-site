@@ -1145,31 +1145,19 @@ nav a:not(.remote-support-nav-btn):hover{
     display:inline-block;
 }
 
-.dropdown-content{
-
-    position:absolute;
-
-    top:100%;
-    left:0;
-
-    min-width:240px;
-
-    background:white;
-
-    border-radius:10px;
-
-    box-shadow:
-        0 10px 25px rgba(0,0,0,.15);
-
-    opacity:0;
-
-    visibility:hidden;
-
-    transform:translateY(10px);
-
-    transition:.2s ease;
-
-    z-index:999;
+.dropdown-content {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  min-width: 240px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(16px);
+  transition: 0.2s ease;
+  z-index: 999;
 }
 
 .dropdown-content a{
