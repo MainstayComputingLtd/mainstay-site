@@ -1,6 +1,8 @@
 ---
 const { title = "Mainstay Computing Ltd." } = Astro.props;
 ---
+// src/layouts/Layout.astro
+const GA_MEASUREMENT_ID = 'G-EHB350NQG5'; // Replace with your ID
 
 <!DOCTYPE html>
 <html lang="en">
@@ -11,19 +13,19 @@ const { title = "Mainstay Computing Ltd." } = Astro.props;
     <link rel="stylesheet" href="/styles/global.css">
     <link rel="icon" type="image/png" href="/favicon.png?v=1">
 	
-	<!-- Google tag (gtag.js) -->
+<!-- Google tag (gtag.js) -->
     <script
       is:inline
       async
-      src={`https://googletagmanager.com{G-EHB350NQG5}`}
+      src={`https://googletagmanager.com{GA_MEASUREMENT_ID}`}
     ></script>
-    <script is:inline define:vars={{ G-EHB350NQG5 }}>
+    <script is:inline define:vars={{ GA_MEASUREMENT_ID }}>
       window.dataLayer = window.dataLayer || [];
       function gtag() {
         dataLayer.push(arguments);
       }
       gtag('js', new Date());
-      gtag('config', G-EHB350NQG5);
+      gtag('config', GA_MEASUREMENT_ID);
     </script>
 	
 	
