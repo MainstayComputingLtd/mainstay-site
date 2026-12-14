@@ -3381,3 +3381,115 @@ footer {
     transform: none;
   }
 }
+
+
+/* ==========================
+   404 PAGE
+   ========================== */
+
+.not-found-page {
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+.not-found-card {
+  background: linear-gradient(135deg, #0d2d52 0%, #16447a 100%);
+  border-top: 4px solid #20a4e6;
+  border-radius: 24px;
+  padding: 3rem 2.5rem;
+  color: #ffffff;
+  text-align: center;
+  box-shadow: 0 14px 32px rgba(13, 45, 82, 0.16);
+  margin-bottom: 2.5rem;
+}
+
+.not-found-badge {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #0d2d52;
+  background: #7cd3ff;
+  padding: 0.32rem 0.85rem;
+  border-radius: 999px;
+  margin-bottom: 1rem;
+}
+
+.not-found-card h2 {
+  color: #ffffff;
+  font-size: 2rem;
+  margin: 0 0 0.85rem;
+}
+
+.not-found-card p {
+  max-width: 680px;
+  margin: 0 auto 2rem;
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.not-found-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.not-found-help {
+  background: rgba(65, 130, 200, 0.10);
+  border: 1px solid rgba(65, 130, 200, 0.18);
+  border-radius: 20px;
+  padding: 2rem 2.25rem;
+}
+
+.not-found-help h3 {
+  color: #0d2d52;
+  margin-top: 0;
+  margin-bottom: 0.65rem;
+}
+
+.not-found-help p {
+  color: #2c3e50;
+  line-height: 1.7;
+  margin: 0 0 1rem;
+}
+
+.not-found-help ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.6rem;
+}
+
+.not-found-help a {
+  color: #1f5fb7;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.not-found-help a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .not-found-card {
+    padding: 2rem 1.35rem;
+  }
+
+  .not-found-card h2 {
+    font-size: 1.6rem;
+  }
+
+  .not-found-actions .btn {
+    width: 100%;
+    max-width: 300px;
+    text-align: center;
+  }
+
+  .not-found-help {
+    padding: 1.5rem 1.25rem;
+  }
+}

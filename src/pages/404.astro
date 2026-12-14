@@ -1,0 +1,57 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout title="Page Not Found - Mainstay Computing Ltd.">
+
+<section class="page-header">
+  <div class="container">
+    <h1>404 - Page Not Found</h1>
+    <p>
+      The page you requested could not be found on Mainstay Computing Ltd.
+    </p>
+  </div>
+</section>
+
+<section class="container page-content not-found-page">
+
+  <div class="not-found-card">
+    <span class="not-found-badge">HTTP 404</span>
+    <h2>We couldn't find that address</h2>
+    <p>
+      The link you followed may be outdated, moved, or mistyped.
+      Use the links below to head back to the homepage or jump directly
+      to common support and service pages.
+    </p>
+
+    <div class="not-found-actions">
+      <a href="/" class="btn btn-secondary">
+        Return to Home
+      </a>
+      <a href="/services" class="btn">
+        View Services
+      </a>
+      <a href="/remote-support" class="btn">
+        Remote Support
+      </a>
+      <a href="/contact-us" class="btn">
+        Contact Us
+      </a>
+    </div>
+  </div>
+
+  <div class="not-found-help">
+    <h3>Need Help Finding Something?</h3>
+    <p>
+      If you were looking for a specific service, invoice payment option, or technical assistance, reach out to our Sechelt team directly:
+    </p>
+    <ul>
+      <li><strong>Phone:</strong> <a href="tel:+16048852410">(604) 885-2410</a></li>
+      <li><strong>Email:</strong> <a href="mailto:support@mainstaycomputing.com">support@mainstaycomputing.com</a></li>
+      <li><strong>Payments:</strong> <a href="/payments">Pay Your Invoice Online</a></li>
+    </ul>
+  </div>
+
+</section>
+
+</BaseLayout>
