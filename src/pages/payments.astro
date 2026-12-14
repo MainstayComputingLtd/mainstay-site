@@ -60,48 +60,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
         <script
           is:inline
           src="https://www.convergepay.com/hosted-payments/buy_button_script/5762542f305235655378695a6f416e674b764a4259774141415a75666e685070"
-        ></script>
-		
-        <script is:inline>
-          (() => {
-            const wrap = document.querySelector(".converge-payment-wrap");
-            if (!wrap) return;
-
-            const configureNewTab = () => {
-              wrap.querySelectorAll("a, form").forEach((el) => {
-                el.setAttribute("target", "_blank");
-                if (el.tagName === "A") {
-                  el.setAttribute("rel", "noopener noreferrer");
-                }
-              });
-            };
-
-            configureNewTab();
-
-            // Watch in case Converge injects or updates its payment link/form asynchronously
-            const observer = new MutationObserver(configureNewTab);
-            observer.observe(wrap, { childList: true, subtree: true });
-
-            // Fallback if Converge binds a JS click handler instead of an <a> or <form>
-            wrap.addEventListener(
-              "click",
-              (e) => {
-                const btn = e.target.closest(".converge-pay-btn, button, [role='button']");
-                if (!btn) return;
-
-                const originalOpen = window.open;
-                window.open = function (url, _target, features) {
-                  return originalOpen.call(window, url, "_blank", features);
-                };
-
-                setTimeout(() => {
-                  window.open = originalOpen;
-                }, 0);
-              },
-              true
-            );
-          })();
-        </script>		
+        ></script>		
 		
       </div>
 
