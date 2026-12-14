@@ -62,6 +62,12 @@ import BaseLayout from "../layouts/BaseLayout.astro";
           src="https://www.convergepay.com/hosted-payments/buy_button_script/5762542f305235655378695a6f416e674b764a4259774141415a75666e685070"
         ></script>		
 		
+        <script>
+          document.querySelectorAll('.converge-payment-wrap form').forEach(form => {
+            form.setAttribute('target', '_blank');
+          });
+        </script>		
+		
       </div>
 
     </div>
