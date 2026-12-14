@@ -10,6 +10,24 @@ const { title = "Mainstay Computing Ltd." } = Astro.props;
     <title>{title}</title>
     <link rel="stylesheet" href="/styles/global.css">
     <link rel="icon" type="image/png" href="/favicon.png?v=1">
+	
+	<!-- Google tag (gtag.js) -->
+    <script
+      is:inline
+      async
+      src={`https://googletagmanager.com{G-EHB350NQG5}`}
+    ></script>
+    <script is:inline define:vars={{ G-EHB350NQG5 }}>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', G-EHB350NQG5);
+    </script>
+	
+	
+	
 </head>
 
 <body>
