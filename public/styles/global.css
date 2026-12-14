@@ -784,49 +784,66 @@ nav a:not(.remote-support-nav-btn):hover{
     margin-top:40px;
 }
 
-.platform-card{
-
-    text-decoration:none;
-
-    color:inherit;
-
-    background:white;
-
-    border-radius:16px;
-
-    padding:40px;
-
-    text-align:center;
-
-    box-shadow:
-        0 4px 18px rgba(0,0,0,.10);
-
-    transition:.25s;
+.platform-card {
+  text-decoration: none;
+  color: inherit;
+  background: #ffffff;
+  border: 1px solid rgba(13, 45, 82, 0.10);
+  border-top: 4px solid #20a4e6;
+  border-radius: 16px;
+  padding: 40px;
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(13, 45, 82, 0.08);
+  transition: transform 0.25s ease, background 0.25s ease, color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
 }
 
-.platform-card:hover{
-
-    transform:translateY(-6px);
-
-    background:#20a4e6;
-
-    color:white;
-
-    box-shadow:
-        0 10px 25px rgba(0,0,0,.20);
+.platform-card h3,
+.platform-card h4 {
+  color: #0d2d52;
+  margin: 0.25rem 0 0;
+  font-size: 1.35rem;
+  transition: color 0.25s ease;
 }
 
-.platform-card:hover h3{
-
-    color:white;
+.platform-card:hover,
+.platform-card:focus-visible {
+  transform: translateY(-6px);
+  background: linear-gradient(135deg, #0d2d52 0%, #16447a 100%);
+  border-color: rgba(32, 164, 230, 0.45);
+  color: #ffffff;
+  box-shadow: 0 14px 32px rgba(13, 45, 82, 0.22);
+  outline: none;
 }
 
-.platform-card:hover .platform-icon{
-
-    color:white;
+.platform-card:hover h3,
+.platform-card:hover h4,
+.platform-card:focus-visible h3,
+.platform-card:focus-visible h4 {
+  color: #ffffff;
 }
 
+.platform-card:hover .platform-icon,
+.platform-card:focus-visible .platform-icon {
+  color: #ffffff;
+}
 
+.download-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 24px;
+  background: #0d2d52;
+  color: #ffffff;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.platform-card:hover .download-btn,
+.platform-card:focus-visible .download-btn {
+  background: #20a4e6;
+  color: #ffffff;
+  box-shadow: 0 6px 16px rgba(32, 164, 230, 0.35);
+}
 
 
 .platform-icon{
@@ -837,34 +854,6 @@ nav a:not(.remote-support-nav-btn):hover{
 
     color:#0d2d52;
 }
-
-.download-btn{
-
-    display:inline-block;
-
-    margin-top:20px;
-
-    padding:12px 24px;
-
-    background:#20a4e6;
-
-    color:white;
-
-    border-radius:8px;
-
-    font-weight:bold;
-	
-	transition:.25s;
-}
-
-.platform-card:hover .download-btn{
-
-    background:white;
-
-    color:#20a4e6;
-}
-
-
 
 .download-grid-mobile{
 
