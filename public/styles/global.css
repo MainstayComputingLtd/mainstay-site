@@ -376,79 +376,57 @@ nav a:not(.remote-support-nav-btn):hover{
     gap:25px;
 }
 
-.feature-card{
-	
-	display: block;
-	
-	text-decoration: none;
-	
-	color: inherit;
+.feature-card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
 
-    background:white;
+  background: white;
+  border-top: 5px solid #20a4e6;
+  border-radius: 12px;
+  padding: 35px;
+  text-align: center;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
 
-    border-top:5px solid #20a4e6;
-
-    border-radius:12px;
-
-    padding:35px;
-
-    text-align:center;
-
-    box-shadow:
-        0 4px 18px rgba(0,0,0,.08);
-
-    transition:
-        transform .25s ease,
-        background-color .25s ease,
-        color .25s ease,
-        box-shadow .25s ease;
+  transition:
+    transform 0.25s ease,
+    background-color 0.25s ease,
+    color 0.25s ease,
+    box-shadow 0.25s ease;
 }
 
-.feature-card:hover{
-
-    transform:translateY(-6px);
-
-    background:#20a4e6;
-
-    color:white;
-
-    box-shadow:
-        0 12px 28px rgba(0,0,0,.15);
-}
-	
-.feature-card h3{
-
-    color:#0d2d52;
-
-    margin-bottom:15px;
-
-    transition:color .25s ease;
-}	
-
-
-.feature-icon{
-
-    height:72px;
-
-    width:72px;
-
-    margin-bottom:18px;
-
-    transition:
-        transform .25s ease,
-        filter .25s ease;
+.feature-card:hover,
+.feature-card:focus-visible {
+  transform: translateY(-6px);
+  background: #20a4e6;
+  color: white;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+  outline: none;
 }
 
-
-.feature-card:hover .feature-icon{
-
-    transform:scale(1.08);
+.feature-card h3 {
+  color: #0d2d52;
+  margin-bottom: 15px;
+  transition: color 0.25s ease;
 }
 
+.feature-icon {
+  height: 72px;
+  width: 72px;
+  margin-bottom: 18px;
+  transition:
+    transform 0.25s ease,
+    filter 0.25s ease;
+}
 
-.feature-card:hover h3{
+.feature-card:hover .feature-icon,
+.feature-card:focus-visible .feature-icon {
+  transform: scale(1.08);
+}
 
-    color:white;
+.feature-card:hover h3,
+.feature-card:focus-visible h3 {
+  color: white;
 }
 
 
