@@ -3481,3 +3481,117 @@ footer {
     padding: 1.5rem 1.25rem;
   }
 }
+
+
+
+
+
+
+/* ==========================
+   REMOTE SUPPORT PAGE
+   ========================== */
+
+.support-assistance-card {
+  margin-top: 3rem;
+  padding: 2rem 2.25rem;
+  background: rgba(65, 130, 200, 0.10);
+  border: 1px solid rgba(65, 130, 200, 0.18);
+  border-radius: 20px;
+}
+
+.support-assistance-card h2 {
+  color: #0d2d52;
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+}
+
+.support-assistance-card p {
+  margin: 0 0 0.75rem;
+  line-height: 1.7;
+  color: #2c3e50;
+}
+
+.support-assistance-card p:last-child {
+  margin-bottom: 0;
+}
+
+.support-phone-link {
+  color: #0d2d52;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.support-phone-link:hover {
+  color: #20a4e6;
+  text-decoration: underline;
+}
+
+.instructions {
+  margin-top: 2rem;
+  padding: 2rem 2.25rem;
+  background: #ffffff;
+  border: 1px solid rgba(13, 45, 82, 0.10);
+  border-top: 4px solid #20a4e6;
+  border-radius: 20px;
+  box-shadow: 0 8px 24px rgba(13, 45, 82, 0.06);
+}
+
+.instructions h2 {
+  color: #0d2d52;
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+.instructions ol {
+  margin: 0;
+  padding-left: 1.4rem;
+  display: grid;
+  gap: 0.65rem;
+  line-height: 1.65;
+  color: #2c3e50;
+}
+
+@media (max-width: 768px) {
+  .download-grid-main,
+  .download-grid-mobile {
+    grid-template-columns: 1fr;
+    gap: 1.1rem;
+    margin-top: 1.5rem;
+  }
+
+  .platform-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1.75rem 1.25rem;
+    border-radius: 14px;
+  }
+
+  .platform-card:hover,
+  .platform-card:focus-visible {
+    transform: none;
+  }
+
+  .platform-logo {
+    height: 64px;
+    margin-bottom: 0.85rem;
+  }
+
+  .platform-card h3,
+  .platform-card h4 {
+    font-size: 1.2rem;
+  }
+
+  .download-btn {
+    margin-top: 1rem;
+    width: 100%;
+    max-width: 240px;
+  }
+
+  .support-assistance-card,
+  .instructions {
+    margin-top: 2rem;
+    padding: 1.5rem 1.25rem;
+    border-radius: 16px;
+  }
+}
