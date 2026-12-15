@@ -139,11 +139,7 @@
     "rating": 5,
     "text": "The team at Mainstay is amazing! Always there for our office in a pinch and happy to help. They maintain multiple systems for us and always have up to date notes and know exactly where we are at. Thank you Matthew and the Mainstay team!"
   },
-  {
-    "name": "Reece Armstrong",
-    "rating": 5,
-    "text": "My laptop charging port was corroded and the computer would not charge. I brought my laptop to mainstay to get fixed and they told me it was unfixable. They told me I was at risk to losing all of my data and advised I backed everything up. …"
-  },
+
   {
     "name": "Mark Hall",
     "rating": 5,
@@ -469,11 +465,7 @@
     "rating": 5,
     "text": "Fast and experienced.  Highly recommend!"
   },
-  {
-    "name": "Maryanne Roy",
-    "rating": 5,
-    "text": "Great prompt and knowledgeable service!"
-  },
+
   {
     "name": "Rochelle T Klein",
     "rating": 5,
@@ -488,10 +480,6 @@
     "name": "Catherine Cooper",
     "rating": 5,
     "text": "Wonderful staff!"
-  },
-  {
-    "name": "Larry Baker",
-    "rating": 5,
-    "text": "Very helpful staff"
   }
+
 ]
