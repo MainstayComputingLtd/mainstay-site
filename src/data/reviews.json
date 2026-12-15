@@ -1,139 +1,497 @@
 [
   {
-    "name": "Daan Zubli.",
+    "name": "Peter Hill",
     "rating": 5,
-    "text": "Amazing help!"
+    "text": "Mainstay Computing has been my go-to for IT diagnostic and repairs since we moved to the Sunshine Coast in 2018. Most recently, I had the pleasure of dealing with Colleen, who was personable and exceptionally skilled at diagnosing my computer issues. She found a couple of practical solutions to what initially seemed like difficult or complex problems to me. I highly recommend Mainstay Computing!"
   },
   {
-    "name": "Daniel Pape.",
+    "name": "Daniel Pape",
     "rating": 5,
     "text": "If you want tech support that actually makes your life easier, look no further than Mainstay Computing. Their team is insightful, articulate, and always ready with smart, practical solutions for any computer challenge. They’ve saved me tons of time, and every interaction proves just how valuable their expertise is. It is always a pleasure dealing with people who know their craft inside and out!"
+  },
+  {
+    "name": "Clarence Copan",
+    "rating": 5,
+    "text": "Hi, I totally wrecked my phone so I heard about Mainstay Computers and gave them a call. I spoke with Colleen and she said to bring it to her to fix, if possible. …"
+  },
+  {
+    "name": "Dale Mark George Hansen",
+    "rating": 5,
+    "text": "My mom brought her flip-phone to Mainstay and was met with pleasant, helpful staff. They fixed the screen in the same day at a reasonable price."
+  },
+  {
+    "name": "Rosalind Gorrie",
+    "rating": 5,
+    "text": "⭐️⭐️⭐️⭐️⭐️ BEST COMPUTER SERVICE ON THE COAST! I cannot say enough good things about the team at Mainstay. They went above and beyond to help me in a pinch today with friendly, honest and extremely fast service. They solved my problem in under an hour when everyone else in town was closed (Fri before long weekend). A huge thank you to Matthew and the rest of the team for this! I would HIGHLY recommend them to anyone. It also doesn’t hurt that the shop is in an adorable little blue house on Mermaid St. right in downtown Sechelt OR that it is fully wheelchair accessible with a wide driveway leading to a ramp up to the door! Thank you, Mainstay!!! 🙏🏻 🙌🏻"
+  },
+  {
+    "name": "Katie Powell",
+    "rating": 5,
+    "text": "Julian was super kind and helpful! Everyone here is knowledgeable. Sometimes it’s hard to know if a computer repair shop is trustworthy but I was grateful to find this place as I was passing through Sechelt."
+  },
+  {
+    "name": "Tamara Cox",
+    "rating": 5,
+    "text": "Always a pleasure working with the team at Mainstay.  I wholeheartedly trust them and continue to use their services even when not on the coast.  Julian responded quickly and was able to resolve my issues and alleviate my concerns. Thank you again."
+  },
+  {
+    "name": "Dan Tsuji",
+    "rating": 5,
+    "text": "Mainstay is always great to deal with. They take the time to make sure everything is operating as expected. Highly recommend!"
+  },
+  {
+    "name": "Pat Niccoli",
+    "rating": 5,
+    "text": "Had a virus on my phone, they helped me out right away and were super nice to deal with. Great folks!"
+  },
+  {
+    "name": "Ellen Adelberg",
+    "rating": 5,
+    "text": "Shout out to Kyle at Mainstay Computing. Couldn’t get my iPad to charge. Tried air blowing the charger connection. No luck. Brought it into Mainstay and Kyle patiently tried various things, landing on a hard reboot and finding an update I had not been notified of. Did all that and Presto it charged! When I asked what I owed, he said not to worry. So at least I can pay them back with a review for stellar service!"
+  },
+  {
+    "name": "Diana Mumford",
+    "rating": 5,
+    "text": "Frustrating computer connection problem for me, but an easy one for Mainstay. Really appeciate the quick service I received today!! Thanks!!!"
+  },
+  {
+    "name": "Jane McKee",
+    "rating": 5,
+    "text": "Had excellent service from Mathew at Mainstay Computing yesterday.  He fixed the problem and the charge was minimal.\nThank You Mathew!"
+  },
+  {
+    "name": "Andrea Flamenco",
+    "rating": 5,
+    "text": "Matthew and the team at Mainstay are not only computer savvy, they are expert detectives and problem solvers. They have helped us several times with complex and stressful situations with patience and great customer service."
+  },
+  {
+    "name": "Bruce Pond",
+    "rating": 5,
+    "text": "I had an intermittent failure-to-boot problem with my laptop.  Took it in to Mainstay (with no appointment!).  Matthew took down the symptoms and kept the computer, and Kyle I believe got it working.  However, I got it home and it didn't boot at all - black screen!  Took it back and Kyle worked on it reseating chips etc. (no additional charge) and now I'm up and reliably running again.  Thanks so much."
+  },
+  {
+    "name": "Jane",
+    "rating": 5,
+    "text": "Julian at Mainstay saved the day for me today! (Again).  While I thought my laptop had permanently expired, remotely he had it up and running again in the space of 2 - 3 minutes. I was able to continue with a webinar I had planned and looks like there is life in the computer yet.  We really appreciate the professionalism, and prompt access for assistance consistently offered by Mainstay over the years.  Thank-you!!"
+  },
+  {
+    "name": "Carolyn Clarke",
+    "rating": 5,
+    "text": "Thank you, Matthew!  You're a tech wizard and your prompt, savvy help was mighty appreciated!  My frazzled nerves were calmed as you sorted out shifting my emails from one website platform to another. Warmly, Carolyn Clarke Programs"
+  },
+  {
+    "name": "Lisa Costa",
+    "rating": 5,
+    "text": "Working with Mainstay over the years has been awesome. They are extremely knowledgeable and are very quick to respond. They look after our business network and computers as well as my personal computers. I would highly recommend them to anyone looking for computer assistance of any type."
+  },
+  {
+    "name": "Deb Cribbes",
+    "rating": 5,
+    "text": "I popped into their office because I had lost all of my contacts on my iPhone and a gentleman was able to recover them in less than a minute.  I am so thankful for his expertise and quick fix! Awesome service!"
+  },
+  {
+    "name": "Rose Hume",
+    "rating": 5,
+    "text": "Mainstay computing is the place to go for all your computer issues. I walked in and was helped right away. Mat found the problem with his expertise and I was back up and running in no time. Thanks so much for being especially able to just drop in. Rose"
   },
   {
     "name": "Brian Dean Williams",
     "rating": 5,
     "text": "Excellent service, fixed my cellphone is seconds, highly recommend"
   },
-  
   {
-    "name": "Dale Mark George Hansen",
+    "name": "Matt Kuss",
     "rating": 5,
-    "text": "My mom brought her flip-phone to Mainstay and was met with pleasant, helpful staff. They fixed the screen in the same day at a reasonable price."
-  },  
- 
-  {
-    "name": "Carolyn Clarke",
-    "rating": 5,
-    "text": "Thank you, Matthew!  You're a tech wizard and your prompt, savvy help was mighty appreciated!  My frazzled nerves were calmed as you sorted out shifting my emails from one website platform to another. Warmly, Carolyn Clarke Programs"
+    "text": "I'm extremely happy with the service I received from Julian at Mainstay Computing today!  I was in a panic as I needed to recover some files I had been working on for a few days - and were not backed up anywhere else other then this machine!  I also needed access to these files today. Julian diagnosed the power supply issue, realize a replacement batter for a 9 year old machine would be nearly impossible to find, and fix the problem by bypassing the batter with a direct power supply - Absolutely Perfect!  Exactly what I needed.  I'm also reassured that should I need my hard drive recovered, they could do that for me."
   },
-  
   {
-    "name": "Rosalind Gorrie",
+    "name": "Ann Hossie",
     "rating": 5,
-    "text": "⭐️⭐️⭐️⭐️⭐️ BEST COMPUTER SERVICE ON THE COAST! I cannot say enough good things about the team at Mainstay. They went above and beyond to help me in a pinch today with friendly, honest and extremely fast service. They solved my problem in under an hour when everyone else in town was closed (Fri before long weekend). A huge thank you to Matthew and the rest of the team for this! I would HIGHLY recommend them to anyone. It also doesn’t hurt that the shop is in an adorable little blue house on Mermaid St. right in downtown Sechelt OR that it is fully wheelchair accessible with a wide driveway leading to a ramp up to the door! Thank you, Mainstay!!! 🙏🏻 🙌🏻"
-  },  
-
-  {
-    "name": "Katie Powell",
-    "rating": 5,
-    "text": "Julian was super kind and helpful! Everyone here is knowledgeable. Sometimes it’s hard to know if a computer repair shop is trustworthy but I was grateful to find this place as I was passing through Sechelt."
-  },  
-
-  {
-    "name": "Tamara Cox",
-    "rating": 5,
-    "text": "Always a pleasure working with the team at Mainstay.  I wholeheartedly trust them and continue to use their services even when not on the coast.  Julian responded quickly and was able to resolve my issues and alleviate my concerns. Thank you again."
-  },  
-
-  {
-    "name": "Dan Tsuji",
-    "rating": 5,
-    "text": "Mainstay is always great to deal with. They take the time to make sure everything is operating as expected. Highly recommend!"
-  },  
-
-  {
-    "name": "Pat Niccoli",
-    "rating": 5,
-    "text": "Had a virus on my phone, they helped me out right away and were super nice to deal with. Great folks!"
-  },  
-  
-  {
-    "name": "Ellen Adelberg",
-    "rating": 5,
-    "text": "Shout out to Kyle at Mainstay Computing. Couldn’t get my iPad to charge. Tried air blowing the charger connection. No luck. Brought it into Mainstay and Kyle patiently tried various things, landing on a hard reboot and finding an update I had not been notified of. Did all that and Presto it charged! When I asked what I owed, he said not to worry. So at least I can pay them back with a review for stellar service!"
+    "text": "I have been so fortunate to have Mainstay close at hand for the last  8 years that we've lived on the Coast.  They have always been so friendly, helpful, efficient and great value for service!  They are the best computer support I have …"
   },
-
   {
-    "name": "Martin Hughes",
+    "name": "Jeni Stafford",
     "rating": 5,
-    "text": "Excellent service, Matthew was patient and thorough and at no time made me feel like the Luddite I am"
-  },    
-
+    "text": "Very efficient, friendly.  Great service at a fair price.  Highly recommend.  My computer stopped working and I hoped they would be able to get the data from the hard drive.  They made a backup copy of all of the data AND got the computer …"
+  },
+  {
+    "name": "Just Lyle",
+    "rating": 5,
+    "text": "Awesome next day service.  I have an old outdated computer that I love but it was getting a bit (a lot) clunky.  The folks at Mainstay got it cleaned up and working great.  They also double the ram for me!   (NOTE:  I had recently taken to …"
+  },
+  {
+    "name": "Stacy Rumba",
+    "rating": 5,
+    "text": "We have been using Mainstay for many years for our business and the service is exceptional.  Always so responsive and they make our most challenging computer issues seem like a walk in the park.  It's so amazing to have a professional service like this available on the Sunshine Coast!"
+  },
   {
     "name": "Tapestry Gardens",
     "rating": 5,
     "text": "Mainstay has helped us with our computers for several years.  They are quick to respond and always get us back to work quickly.  Thank You"
-  },    
-
+  },
   {
-    "name": "Bruce Pond",
+    "name": "Joan Barrington",
     "rating": 5,
-    "text": "I had an intermittent failure-to-boot problem with my laptop.  Took it in to Mainstay (with no appointment!).  Matthew took down the symptoms and kept the computer, and Kyle I believe got it working.  However, I got it home and it didn't boot at all - black screen!  Took it back and Kyle worked on it reseating chips etc. (no additional charge) and now I'm up and reliably running again.  Thanks so much."
-  },    
-
+    "text": "I can't imagine what it would be like, if we didn't have Mainstay Computing!  I'm just so glad that I found them.  I definitely rest better, when I know they are always there, when issues arise."
+  },
+  {
+    "name": "Samantha Kimm",
+    "rating": 5,
+    "text": "The team at Mainstay is amazing! Always there for our office in a pinch and happy to help. They maintain multiple systems for us and always have up to date notes and know exactly where we are at. Thank you Matthew and the Mainstay team!"
+  },
+  {
+    "name": "Reece Armstrong",
+    "rating": 5,
+    "text": "My laptop charging port was corroded and the computer would not charge. I brought my laptop to mainstay to get fixed and they told me it was unfixable. They told me I was at risk to losing all of my data and advised I backed everything up. …"
+  },
+  {
+    "name": "Mark Hall",
+    "rating": 5,
+    "text": "Ok not often you have the desire to write a very objective salute to a fantastic team such as Mainstay Computing. be it phone call or dropping off a laptop they will save the day!! Let it be said confidence is high you will get the help you …"
+  },
+  {
+    "name": "Everlea Yarn",
+    "rating": 5,
+    "text": "Awesome service. So grateful that they fixed my MacBook Pro. I'll be going back here for all of my computer needs going forward. They also sell hard drives and things of that sort, so I'll be supporting them in that way as well."
+  },
+  {
+    "name": "Vaughan Kooyman",
+    "rating": 5,
+    "text": "We’ve been doing business with Matthew and Mainstay Computing for over 7 years and have always enjoyed prompt and experienced support on all of our technical issues. …"
+  },
+  {
+    "name": "Laurie-Ann Ketter",
+    "rating": 5,
+    "text": "Fantastic experience today!! My baby Mac was back in my hands by early afternoon with it's \"PUPS\" problem solved. It wasn't the cute, fuzzy pups for sure!! Thank you Kyle and staff for your magic!!! I'll be more careful from now on 😁👍😁. …"
+  },
+  {
+    "name": "Karen Best",
+    "rating": 5,
+    "text": "Very welcoming and friendly. Kyle did a quick check-up on my printer and got it working again. He didn't charge me which, as a senior, I really appreciated. Thanks, Kyle!"
+  },
+  {
+    "name": "Kate O'Connell",
+    "rating": 5,
+    "text": "The power supply for my desktop computer failed without warning, so I called this place up and asked if they were able to repair it. I explained exactly what happened and it turns out that it had to be replaced entirely. Given the situation …"
+  },
+  {
+    "name": "Kristy Wakatsuki",
+    "rating": 5,
+    "text": "Absolutely lovely business! Clear and patient personalized help when I needed it dearly. I 100 percent recommend coming to Mainstay, a local owned and operated company willing to give quality service. Thank you!"
+  },
+  {
+    "name": "Martin Hughes",
+    "rating": 5,
+    "text": "Excellent service, Matthew was patient and thorough and at no time made me feel like the Luddite I am"
+  },
+  {
+    "name": "Sukoshi Fahey",
+    "rating": 5,
+    "text": "They got me in right away and fixed my SMPT problem plus a few others. Colleen was very knowledgeable and I was very impressed."
+  },
+  {
+    "name": "Dale Harvey",
+    "rating": 5,
+    "text": "Terrific service!\n\nMatthew was able to recover my files and save the day! …"
+  },
+  {
+    "name": "Robert Dall",
+    "rating": 5,
+    "text": "I could not be more happy with Mainstay Computers servicing of my computer. Their customer service was top notch, communication was clear and turn around time of repairs was great. 15/10"
+  },
+  {
+    "name": "Irish Eyes",
+    "rating": 5,
+    "text": "Once again Mainstay Computing has come to my rescue! I've been trying to get the laptop manufacturer to fix the problem for a week. In less than an hour Chris had it fixed. Would highly recommend this company."
+  },
+  {
+    "name": "Larry Bowe",
+    "rating": 5,
+    "text": "We on the lower Sunshine Coast are very lucky to have these knowledgeable, professional and friendly experts in our area. Be assured you will be happy with the experience and the positive interaction  and as a bonus your computer needs will be met. Thank you Aaron, Colleen and Matthew!"
+  },
+  {
+    "name": "David McGrath",
+    "rating": 5,
+    "text": "I recently took my computer into their shop to double confirm that it is no longer fixable as it kept saying disk full and I wanted Windows 10 installed, another local company said no can do.  That took four and a half days to find out they …"
+  },
+  {
+    "name": "Gertrūda Štuopytė",
+    "rating": 5,
+    "text": "Recommend 100%!!! I came in with an issue of internet not connecting properly and Matthew fixed it in 3 minutes. Everyone was really nice, smiling first thing in the morning and obviously very helpful. Thank you!"
+  },
+  {
+    "name": "Laura Enright",
+    "rating": 5,
+    "text": "As a first time customer I called Mainstay and expected to make an appointment to haul in my computer.\nBut my problem was solved remotely in a few minutes at a great price!\nWow! I’m thrilled!"
+  },
+  {
+    "name": "Diana Mumford",
+    "rating": 5,
+    "text": "Attempted to turn on laptap but just a black screen. Took into Mainstay Computing on Monday morning, and just a few hours later the laptop was repaired and working great. So pleased to have such a responsive computer repair business such as Mainstay in Sechelt!! Thank You!!"
+  },
+  {
+    "name": "Iyinisiw Einman",
+    "rating": 5,
+    "text": "These guys are terrific.  Fast, reliable, and totally know their stuff.  We cannot recommend them enough. …"
+  },
+  {
+    "name": "Bruce Waite",
+    "rating": 5,
+    "text": "We always enjoy a visit from Matthew at Mainstay Computing.\n\nKnowing our computer is in good hands brings us peace of mind. …"
+  },
+  {
+    "name": "Patricia Hetherington",
+    "rating": 5,
+    "text": "Mainstay Computing always provides amazing service with professional and effective results. …"
+  },
+  {
+    "name": "A Google User",
+    "rating": 5,
+    "text": "Mainstay computing has always taken care of our needs, no matter how big or small. …"
+  },
+  {
+    "name": "suzanne mahoney",
+    "rating": 5,
+    "text": "I had trouble with my computer today and I took it to Mainstay, Colleen was amazing and fixed my problem in no time. They didn't charge me a lot and I left very happy . I totally recommend them any time."
+  },
+  {
+    "name": "Therese 'Tag' Goulet",
+    "rating": 5,
+    "text": "Matt and the Mainstay team (Aaron, Beth, Chris, Colleen) are fantastic! They work quickly, speak plain English for those of us who aren't computer experts, and get things done right for a good price!"
+  },
+  {
+    "name": "Tara Sullivan Real Estate",
+    "rating": 5,
+    "text": "They are always there to help! Every time I call with an issue, they are quick to respond, super friendly and get me back on track in no time at all!! Highly recommend Mainstay Computing for all your technical challenges."
+  },
+  {
+    "name": "BJ Hockley",
+    "rating": 5,
+    "text": "Thank you to Julian for putting my mind at ease about my Laptop yesterday.  Mainstay is the best place to take your computer on the Coast."
+  },
+  {
+    "name": "TiV",
+    "rating": 5,
+    "text": "I had an issue arise that I thought was going to be a real headache for me. I posted in a local FB group for advice and Matthew at Mainstay jumped in with a solution and even offered to help. Within an hour my issue was resolved! Modern-day miracle and I can't say thank you enough."
+  },
+  {
+    "name": "Ryan Albury",
+    "rating": 5,
+    "text": "I’ve been in twice and they nailed it both times.\nVery helpful, very fair priced for the work performed, and the environment was very warm, welcoming, as were the staff.\nHighly recommended"
+  },
+  {
+    "name": "LJ Penner",
+    "rating": 5,
+    "text": "A big shout out to this team. They were quick, friendly, had great advice and got us back up and running when we were in a bind. Thanks so much!!"
+  },
+  {
+    "name": "Karl Kirk",
+    "rating": 5,
+    "text": "Just amazing service.  From the initial call for help, to getting an appointment, to a technician on-site fixing our system; it was all just great. …"
+  },
+  {
+    "name": "Lorraine Caple",
+    "rating": 5,
+    "text": "Fantastic service when my computer died suddenly.\nPrompt, friendly,  knowledgeable staff had me up and running with a new computer 24 hours\nlater."
+  },
   {
     "name": "Marianne Bush",
     "rating": 5,
     "text": "As always, excellent service.   Thank you very much for fixing my computer issue."
   },
-  
   {
-    "name": "Peter Hill",
+    "name": "Gibsons Medical",
     "rating": 5,
-    "text": "Mainstay Computing has been my go-to for IT diagnostic and repairs since we moved to the Sunshine Coast in 2018. Most recently, I had the pleasure of dealing with Colleen, who was personable and exceptionally skilled at diagnosing my computer issues. She found a couple of practical solutions to what initially seemed like difficult or complex problems to me. I highly recommend Mainstay Computing!"
-  },   
-    
+    "text": "Mainstay Computing is always there for us when we need help with our systems.\n\nThank you for all the support and your attention to details."
+  },
   {
-    "name": "Rose Hume",
+    "name": "Melanie Simpson",
     "rating": 5,
-    "text": "Mainstay computing is the place to go for all your computer issues. I walked in and was helped right away. Mat found the problem with his expertise and I was back up and running in no time. Thanks so much for being especially able to just drop in. Rose"
-  }, 
-
+    "text": "Fantastic service at a very competitive price.\n\nMainstay has always been there for us; they are a great team that does great work."
+  },
   {
-    "name": "Sukoshi Fahey",
+    "name": "Barbie Whitworth",
     "rating": 5,
-    "text": "They got me in right away and fixed my SMPT problem plus a few others. Colleen was very knowledgeable and I was very impressed."
-  }, 
-
+    "text": "I don't think there is anyone else on the Sunshine Coast who has as much experience and technical knowledge as Matthew at Mainstay Computing. …"
+  },
   {
-    "name": "Jane",
+    "name": "Jacquie Parry",
     "rating": 5,
-    "text": "Julian at Mainstay saved the day for me today! (Again).  While I thought my laptop had permanently expired, remotely he had it up and running again in the space of 2 - 3 minutes. I was able to continue with a webinar I had planned and looks like there is life in the computer yet.  We really appreciate the professionalism, and prompt access for assistance consistently offered by Mainstay over the years.  Thank-you!!"
-  }, 
-
+    "text": "Matthew and his team always go above and beyond the call of duty to help us out when we get into a jam. …"
+  },
+  {
+    "name": "Sue Mentiply",
+    "rating": 5,
+    "text": "Super helpful, knowledgeable and conversed in layman's terms, which as a newbie to all the technologies I really appreciated, highly recommend,a gold star for customer service!"
+  },
+  {
+    "name": "Lori Sokoluk",
+    "rating": 5,
+    "text": "Great service!  Couldn't be happier with my repairs.\n\nReally approachable team that was patient with all of my questions."
+  },
+  {
+    "name": "Karon Kosof",
+    "rating": 5,
+    "text": "once again Matt came to my rescue.  Professional, compassionate, responsive!   Found the problem, fixed the problem, quickly"
+  },
   {
     "name": "Sharon Vipond",
     "rating": 5,
     "text": "Best service! Helped me out with a major paper jam! Thankyou"
-  }, 
-
+  },
   {
-    "name": "Deb Cribbes",
+    "name": "Sechelt Fire Department",
     "rating": 5,
-    "text": "I popped into their office because I had lost all of my contacts on my iPhone and a gentleman was able to recover them in less than a minute.  I am so thankful for his expertise and quick fix! Awesome service!"
-  }, 
-
+    "text": "Thank you again SO MUCH for all your work and knowledge. We appreciate your service very much! …"
+  },
   {
-    "name": "Joan Barrington",
+    "name": "Gemma Goss",
     "rating": 5,
-    "text": "I can't imagine what it would be like, if we didn't have Mainstay Computing!  I'm just so glad that I found them.  I definitely rest better, when I know they are always there, when issues arise."
-  }, 
-
+    "text": "Really great service.  Fast turn around times and always available for quick support questions. …"
+  },
   {
-    "name": "Lisa Costa",
+    "name": "Richard Boothroyd",
     "rating": 5,
-    "text": "Working with Mainstay over the years has been awesome. They are extremely knowledgeable and are very quick to respond. They look after our business network and computers as well as my personal computers. I would highly recommend them to anyone looking for computer assistance of any type."
-  } 
-
-  
+    "text": "Very helpful and responsive!  I needed some legacy accessories and they help me out at no charge!"
+  },
+  {
+    "name": "Kelly Davidson",
+    "rating": 5,
+    "text": "Don't be afraid to ask for help from Mainstay Computing!\nSuper friendly and amazingly knowledgeable tech heroes!"
+  },
+  {
+    "name": "Daan Zubli",
+    "rating": 5,
+    "text": "Amazing help!"
+  },
+  {
+    "name": "Tra C",
+    "rating": 5,
+    "text": "Thank you SO much for all of your excellent computer care.\n\nHighly recommending to all of my colleagues."
+  },
+  {
+    "name": "Russ Janes",
+    "rating": 5,
+    "text": "Great place ,great people and they are very knowledgeable. Would recommend  to everyone."
+  },
+  {
+    "name": "Patrick Crawford",
+    "rating": 5,
+    "text": "Great friendly and knowledgeable staff for solving problems on Windows computers. Very reasonable prices."
+  },
+  {
+    "name": "Kenneth Huffman",
+    "rating": 5,
+    "text": "Colleen supertech superfast"
+  },
+  {
+    "name": "James Stobie",
+    "rating": 5,
+    "text": "Great work.\n\nMainstay Computing always keeps our systems up and running smoothly."
+  },
+  {
+    "name": "Diana Waite",
+    "rating": 5,
+    "text": "Absolutely superb support for our home.\n\nHighly recommended to any and all."
+  },
+  {
+    "name": "marilyn duggan",
+    "rating": 5,
+    "text": "These guys definitely go above and beyond. Excellent advice and service."
+  },
+  {
+    "name": "A Google User",
+    "rating": 5,
+    "text": "I love you guys, your response is almost always immediate and that is just so wonderfully refreshing compared to any other people working with the internet. …"
+  },
+  {
+    "name": "Angie Baylis",
+    "rating": 5,
+    "text": "Thank you for bailing us out of our Telus dilemma!  As always, amazing."
+  },
+  {
+    "name": "Tonia Hrd.",
+    "rating": 5,
+    "text": "Well recomended. Very honest guys. Reasonable price.    Maria"
+  },
+  {
+    "name": "Samantha Turner",
+    "rating": 5,
+    "text": "Great work, always going above and beyond for their customers!!"
+  },
+  {
+    "name": "Robert Gibson",
+    "rating": 5,
+    "text": "fantastic experience. very attentive to our needs (and our limitations)."
+  },
+  {
+    "name": "Doug Proby",
+    "rating": 5,
+    "text": "Highly recommend!  Fast service and great results."
+  },
+  {
+    "name": "Julie Watson",
+    "rating": 5,
+    "text": "Just wanted to thank you so much for all of the great work.\n\nThanks a million."
+  },
+  {
+    "name": "jack bienkowski",
+    "rating": 5,
+    "text": "Great service. Very knowledgeable staff."
+  },
+  {
+    "name": "Johnny Brynelsen",
+    "rating": 5,
+    "text": "Great work.  Thanks for getting us up and running."
+  },
+  {
+    "name": "Raymond Addison",
+    "rating": 5,
+    "text": "quick, fast, efficient and great value for money"
+  },
+  {
+    "name": "Stephen Senini",
+    "rating": 5,
+    "text": "Thank you, Thank you, Thank you!\n\nBack up and running quickly and painlessly."
+  },
+  {
+    "name": "marina watson",
+    "rating": 5,
+    "text": "Always friendly and super helpful!! Thanks!"
+  },
+  {
+    "name": "Dora McNeal",
+    "rating": 5,
+    "text": "Always helpful... reasonable price...."
+  },
+  {
+    "name": "Deb Proby",
+    "rating": 5,
+    "text": "Fast and experienced.  Highly recommend!"
+  },
+  {
+    "name": "Maryanne Roy",
+    "rating": 5,
+    "text": "Great prompt and knowledgeable service!"
+  },
+  {
+    "name": "Rochelle T Klein",
+    "rating": 5,
+    "text": "Excellent service and follow up"
+  },
+  {
+    "name": "Jan Adaskin",
+    "rating": 5,
+    "text": "Excellent service at a reasonable cost."
+  },
+  {
+    "name": "Catherine Cooper",
+    "rating": 5,
+    "text": "Wonderful staff!"
+  },
+  {
+    "name": "Larry Baker",
+    "rating": 5,
+    "text": "Very helpful staff"
+  }
 ]
