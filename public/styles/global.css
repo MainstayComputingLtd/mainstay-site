@@ -1281,8 +1281,6 @@ footer {
 
 
 
-
-
 /* ==========================
    WARRANTY / POLICY PAGE
    ========================== */
@@ -1344,7 +1342,7 @@ footer {
 
 .reasons-grid li::before,
 .reason-card::before {
-  content: "✓";
+  content: "\2713";
   position: absolute;
   left: 0.8rem;
   top: 50%;
@@ -1359,6 +1357,7 @@ footer {
   color: #ffffff;
   font-size: 0.78rem;
   font-weight: 700;
+  line-height: 1;
 }
 
 .reasons-grid li:hover,
