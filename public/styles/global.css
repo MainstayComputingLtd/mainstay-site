@@ -1686,6 +1686,7 @@ footer {
 }
 
 .service-detail-card {
+  scroll-margin-top: 110px;
   display: grid;
   grid-template-columns: minmax(0, 1fr) 340px;
   gap: 2.25rem;
