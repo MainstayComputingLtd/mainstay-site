@@ -377,6 +377,12 @@ nav a:not(.remote-support-nav-btn):hover{
 }
 
 .feature-card{
+	
+	display: block;
+	
+	text-decoration: none;
+	
+	color: inherit;
 
     background:white;
 
