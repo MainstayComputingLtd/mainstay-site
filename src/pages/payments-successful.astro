@@ -1,0 +1,67 @@
+
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout title="Payment Successful - Mainstay Computing Ltd.">
+
+<section class="page-header">
+  <div class="container">
+    <h1>Payment Received</h1>
+    <p>Thank You for Choosing Mainstay Computing Ltd.</p>
+  </div>
+</section>
+
+<section class="container page-content payment-success-page">
+
+  <div class="payment-success-card">
+    <div class="payment-success-icon" aria-hidden="true">✓</div>
+    <span class="payment-success-badge">Transaction Complete</span>
+
+    <h2>Thank You for Your Business!</h2>
+
+    <p class="payment-success-lead">
+      Your online payment has been successfully processed and received by Mainstay Computing Ltd.
+    </p>
+
+    <p>
+      A confirmation receipt from our payment processor has been sent to the email address
+      provided during checkout. We will apply your payment to your account or invoice promptly.
+    </p>
+
+    <div class="payment-success-actions">
+      <a class="btn btn-secondary" href="/">
+        RETURN HOME
+      </a>
+      <a class="btn" href="/services">
+        EXPLORE OUR SERVICES
+      </a>
+    </div>
+  </div>
+
+  <div class="payment-success-details">
+    <div class="payment-success-info-card">
+      <h3>What Happens Next?</h3>
+      <ul class="payment-success-list">
+        <li>Keep a copy of your email confirmation for your records</li>
+        <li>Our team will match your payment to your invoice or account</li>
+        <li>No further action is required unless you have a follow-up question</li>
+      </ul>
+    </div>
+
+    <div class="payment-success-info-card">
+      <h3>Questions About Your Receipt?</h3>
+      <p>
+        If you need a duplicate invoice copy or have any billing questions, feel free to
+        reach out to our Sechelt office during regular business hours.
+      </p>
+      <p class="payment-success-contact">
+        <strong>Phone:</strong> <a href="tel:6048853370">(604) 885-3370</a><br />
+        <strong>Email:</strong> <a href="mailto:info@mainstaycomputing.com">info@mainstaycomputing.com</a>
+      </p>
+    </div>
+  </div>
+
+</section>
+
+</BaseLayout>
