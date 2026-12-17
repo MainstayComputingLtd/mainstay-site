@@ -1,5 +1,66 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+
+interface TeamMember {
+  name: string;
+  role: string;
+  portrait: string;
+  portraitAlt: string;
+  bio: string[];
+}
+
+const teamMembers: TeamMember[] = [
+  {
+    name: "Matthew Lehmann",
+    role: "Founder & CEO",
+    portrait: "/images/bio/matthew-lehmann.jpg",
+    portraitAlt: "Portrait of Matthew Lehmann, Founder and CEO of Mainstay Computing Ltd.",
+    bio: [
+      "Matthew is the founder and CEO of Mainstay Computing Ltd. For more than 25 years, he has helped organizations across the Sunshine Coast leverage technology to improve security, productivity, and resilience. As the leader of Mainstay's managed IT and cybersecurity practice, Matthew works closely with clients on strategic technology planning, cloud solutions, Microsoft 365, business continuity, infrastructure design, and risk management.",
+      "His passion is helping businesses navigate an increasingly complex technology landscape while ensuring their systems remain secure, reliable, and aligned with their goals. Through a combination of technical expertise and practical business insight, Matthew has earned a reputation as a trusted technology advisor to organizations throughout the Sunshine Coast and beyond.",
+    ],
+  },
+  {
+    name: "Beth Lehmann",
+    role: "Chief Financial Officer & Operations Manager",
+    portrait: "/images/bio/beth-lehmann.jpg",
+    portraitAlt: "Portrait of Beth Lehmann, Chief Financial Officer and Operations Manager",
+    bio: [
+      "Beth oversees the financial and operational functions of Mainstay Computing Ltd., ensuring the organization continues to deliver exceptional service while maintaining efficient and sustainable business practices. She manages accounting, administration, vendor relationships, and internal processes that keep the company operating smoothly.",
+      "Her commitment to organization, accountability, and continuous improvement helps support both the Mainstay team and the clients they serve. Behind every successful service experience is a strong operational foundation, and Beth plays a critical role in making that happen.",
+    ],
+  },
+  {
+    name: "Colleen Gemmell",
+    role: "Director of Client Success & Senior Systems Consultant",
+    portrait: "/images/bio/colleen-gemmell.jpg",
+    portraitAlt: "Portrait of Colleen Gemmell, Director of Client Success and Senior Systems Consultant",
+    bio: [
+      "Colleen is a senior technology consultant and one of Mainstay's most trusted client advisors. She combines deep technical expertise with an exceptional ability to communicate complex technology concepts in a clear and practical way. Clients value her thoughtful approach, attention to detail, and unwavering commitment to delivering outstanding service.",
+      "Colleen specializes in Microsoft 365, Apple, end-user support, cybersecurity awareness, and technology adoption. Her focus is ensuring that every client receives responsive support, effective solutions, and an exceptional overall experience. She is passionate about building long-term relationships and helping organizations get the most value from their technology investments.",
+    ],
+  },
+  {
+    name: "Kyle Lapointe",
+    role: "Systems & Support Specialist",
+    portrait: "/images/bio/kyle-lapointe.jpg",
+    portraitAlt: "Portrait of Kyle Lapointe, Systems and Support Specialist",
+    bio: [
+      "Kyle is a highly skilled troubleshooter and support engineer with a talent for quickly identifying and resolving complex technical issues. He supports a wide range of technologies including workstations, hardware, software, business applications, and network systems.",
+      "Whether assisting a client with a critical issue or deploying new technology solutions, Kyle is known for his methodical approach, technical expertise, and dedication to delivering meaningful results. His ability to turn complex technical challenges into practical solutions makes him an invaluable member of the Mainstay team.",
+    ],
+  },
+  {
+    name: "Julian Killam",
+    role: "Infrastructure & Support Specialist",
+    portrait: "/images/bio/julian-killam.jpg",
+    portraitAlt: "Portrait of Julian Killam, Infrastructure and Support Specialist",
+    bio: [
+      "Julian brings a broad range of technical knowledge and experience to the Mainstay team. He assists clients with everything from day-to-day support requests to infrastructure projects, cloud services, and business technology solutions.",
+      "Known for his professionalism and client-focused approach, Julian enjoys helping organizations improve efficiency, strengthen security, and overcome technology challenges. His commitment to continuous learning ensures clients benefit from modern, effective solutions that support their long-term success.",
+    ],
+  },
+];
 ---
 
 <BaseLayout title="About Us - Meet the Team | Mainstay Computing Ltd.">
@@ -7,8 +68,8 @@ import BaseLayout from "../layouts/BaseLayout.astro";
     <div class="container">
       <h1>Meet the Team Behind Your Technology Success</h1>
       <p>
-	    For more than two decades, Mainstay Computing has helped Sunshine Coast businesses and homeowners stay secure, productive, and connected. Our team combines deep technical expertise with responsive local service to deliver trusted IT support, cybersecurity, cloud solutions, and strategic technology guidance.
-	  </p>
+        For more than two decades, Mainstay Computing has helped Sunshine Coast businesses and homeowners stay secure, productive, and connected. Our team combines deep technical expertise with responsive local service to deliver trusted IT support, cybersecurity, cloud solutions, and strategic technology guidance.
+      </p>
     </div>
   </section>
 
@@ -29,66 +90,27 @@ import BaseLayout from "../layouts/BaseLayout.astro";
     <h2 class="section-heading">Our Team</h2>
 
     <div class="team-grid">
-      <div class="team-card">
-        <h3>Matthew Lehmann</h3>
-        <p class="team-role">Founder &amp; CEO</p>
-        <p>
-           Matthew is the founder and CEO of Mainstay Computing Ltd. For more than 25 years, he has helped organizations across the Sunshine Coast leverage technology to improve security, productivity, and resilience. As the leader of Mainstay's managed IT and cybersecurity practice, Matthew works closely with clients on strategic technology planning, cloud solutions, Microsoft 365, business continuity, infrastructure design, and risk management.
-        </p>
-		<p>
-           His passion is helping businesses navigate an increasingly complex technology landscape while ensuring their systems remain secure, reliable, and aligned with their goals. Through a combination of technical expertise and practical business insight, Matthew has earned a reputation as a trusted technology advisor to organizations throughout the Sunshine Coast and beyond.
-        </p>
-      </div>
-
-      <div class="team-card">
-        <h3>Beth Lehmann</h3>
-        <p class="team-role">Chief Financial Officer & Operations Manager</p>
-        <p>
-          Beth oversees the financial and operational functions of Mainstay Computing Ltd., ensuring the organization continues to deliver exceptional service while maintaining efficient and sustainable business practices. She manages accounting, administration, vendor relationships, and internal processes that keep the company operating smoothly.
-        </p>
-		<p>
-          Her commitment to organization, accountability, and continuous improvement helps support both the Mainstay team and the clients they serve. Behind every successful service experience is a strong operational foundation, and Beth plays a critical role in making that happen. 
-        </p>
-      </div>
-
-      <div class="team-card">
-        <h3>Colleen Gemmell</h3>
-        <p class="team-role">Director of Client Success & Senior Systems Consultant</p>
-        <p>
-        Colleen is a senior technology consultant and one of Mainstay's most trusted client advisors. She combines deep technical expertise with an exceptional ability to communicate complex technology concepts in a clear and practical way. Clients value her thoughtful approach, attention to detail, and unwavering commitment to delivering outstanding service.
-        </p> 
-		<p>
-		Colleen specializes in Microsoft 365, Apple, end-user support, cybersecurity awareness, and technology adoption. Her focus is ensuring that every client receives responsive support, effective solutions, and an exceptional overall experience. She is passionate about building long-term relationships and helping organizations get the most value from their technology investments.
-		</p>
-		
-      </div>
-
-      <div class="team-card">
-        <h3>Kyle Lapointe</h3>
-        <p class="team-role">Systems & Support Specialist</p>
-        <p>
-          Kyle is a highly skilled troubleshooter and support engineer with a talent for quickly identifying and resolving complex technical issues. He supports a wide range of technologies including workstations, hardware, software, business applications, and network systems.
-        </p>
-		<p>
-		Whether assisting a client with a critical issue or deploying new technology solutions, Kyle is known for his methodical approach, technical expertise, and dedication to delivering meaningful results. His ability to turn complex technical challenges into practical solutions makes him an invaluable member of the Mainstay team.
-		</p>
-		
-      </div>
-
-      <div class="team-card">
-        <h3>Julian Killam</h3>
-        <p class="team-role">Infrastructure & Support Specialist</p>
-        <p>
-          Julian brings a broad range of technical knowledge and experience to the Mainstay team. He assists clients with everything from day-to-day support requests to infrastructure projects, cloud services, and business technology solutions.
-        </p>
-		<p>
-		Known for his professionalism and client-focused approach, Julian enjoys helping organizations improve efficiency, strengthen security, and overcome technology challenges. His commitment to continuous learning ensures clients benefit from modern, effective solutions that support their long-term success.
-		</p>
-		
-		
-      </div>
+      {teamMembers.map((member) => (
+        <article class="team-card">
+          <div class="team-portrait-frame">
+            <img
+              src={member.portrait}
+              alt={member.portraitAlt}
+              class="team-portrait"
+              width="400"
+              height="400"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <h3>{member.name}</h3>
+          <p class="team-role">{member.role}</p>
+          {member.bio.map((paragraph) => (
+            <p>{paragraph}</p>
+          ))}
+        </article>
+      ))}
     </div>
-
 
     <h2 class="section-heading">Awards &amp; Community Recognition</h2>
 
@@ -201,7 +223,6 @@ import BaseLayout from "../layouts/BaseLayout.astro";
         </aside>
       </div>
     </div>
-
 
     <div class="policy-link-card">
       <h2>Additional Information</h2>
