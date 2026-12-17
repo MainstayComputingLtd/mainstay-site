@@ -664,16 +664,42 @@ nav a:not(.remote-support-nav-btn):hover{
   align-items: stretch;
 }
 
-.team-portrait-frame {
-  width: 100%;
-  aspect-ratio: 4 / 5;
-  overflow: hidden;
-  border-radius: 14px;
-  margin-bottom: 1.15rem;
-  background: rgba(13, 45, 82, 0.08);
-  border: 1px solid rgba(13, 45, 82, 0.12);
+.team-card {
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border: 1px solid rgba(13, 45, 82, 0.10);
+  border-top: 4px solid #20a4e6;
+  border-radius: 20px;
+  padding: 1.75rem;
+  box-shadow: 0 8px 24px rgba(13, 45, 82, 0.06);
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
 }
 
+.team-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(32, 164, 230, 0.42);
+  box-shadow: 0 14px 30px rgba(13, 45, 82, 0.11);
+}
+
+.team-portrait-frame {
+  width: 100%;
+  max-width: 170px;
+  aspect-ratio: 1 / 1;
+  margin: 0 auto 1.15rem;
+  overflow: hidden;
+  border-radius: 16px;
+  background: linear-gradient(
+    145deg,
+    rgba(13, 45, 82, 0.06),
+    rgba(32, 164, 230, 0.14)
+  );
+  border: 3px solid rgba(32, 164, 230, 0.28);
+  box-shadow: 0 6px 16px rgba(13, 45, 82, 0.08);
+}
 
 .team-portrait {
   display: block;
@@ -684,44 +710,49 @@ nav a:not(.remote-support-nav-btn):hover{
   transition: transform 0.3s ease;
 }
 
-.team-card {
-  display: flex;
-  flex-direction: column;
-  background: rgba(65, 130, 200, 0.12);
-  border: 1px solid rgba(43, 108, 176, 0.22);
-  border-radius: 18px;
-  padding: 1.75rem;
-  transition: transform 0.25s ease, background-color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
-}
-
-.team-card:hover {
-  transform: translateY(-4px);
-  background: rgba(43, 108, 176, 0.18);
-  border-color: rgba(43, 108, 176, 0.38);
-  box-shadow: 0 12px 24px rgba(13, 45, 82, 0.10);
-  transform: scale(1.03);
+.team-card:hover .team-portrait {
+  transform: scale(1.04);
 }
 
 .team-card h3 {
-  color: #1e3a5f;
-  margin: 0 0 0.35rem;
+  color: #0d2d52;
+  margin: 0 0 0.4rem;
   font-size: 1.25rem;
+  text-align: center;
 }
 
 .team-role {
-  color: #0d2d52;
+  align-self: center;
+  display: inline-block;
+  color: #1f5fb7;
+  background: rgba(32, 164, 230, 0.12);
+  padding: 0.28rem 0.75rem;
+  border-radius: 999px;
   font-weight: 700;
-  font-size: 0.95rem;
-  margin: 0 0 0.9rem;
+  font-size: 0.85rem;
+  line-height: 1.35;
+  text-align: center;
+  margin: 0 0 1rem;
 }
 
-.team-card p {
+.team-card p:not(.team-role) {
   margin: 0 0 0.9rem;
   line-height: 1.65;
+  color: #2c3e50;
 }
 
 .team-card p:last-child {
   margin-bottom: 0;
+}
+
+@media (max-width: 600px) {
+  .team-card {
+    padding: 1.45rem 1.25rem;
+  }
+
+  .team-portrait-frame {
+    max-width: 145px;
+  }
 }
 
 .policy-link-card .btn {
