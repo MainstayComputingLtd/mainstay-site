@@ -688,7 +688,7 @@ nav a:not(.remote-support-nav-btn):hover{
 .team-portrait-frame {
   width: 100%;
   max-width: 170px;
-  aspect-ratio: 1 / 1;
+  aspect-ratio: 4 / 5;
   margin: 0 auto 1.15rem;
   overflow: hidden;
   border-radius: 16px;
@@ -700,6 +700,17 @@ nav a:not(.remote-support-nav-btn):hover{
   border: 3px solid rgba(32, 164, 230, 0.28);
   box-shadow: 0 6px 16px rgba(13, 45, 82, 0.08);
 }
+
+@media (max-width: 600px) {
+  .team-card {
+    padding: 1.45rem 1.25rem;
+  }
+
+  .team-portrait-frame {
+    max-width: 145px;
+  }
+}
+
 
 .team-portrait {
   display: block;
@@ -745,15 +756,7 @@ nav a:not(.remote-support-nav-btn):hover{
   margin-bottom: 0;
 }
 
-@media (max-width: 600px) {
-  .team-card {
-    padding: 1.45rem 1.25rem;
-  }
 
-  .team-portrait-frame {
-    max-width: 145px;
-  }
-}
 
 .policy-link-card .btn {
   margin-left: 0;
